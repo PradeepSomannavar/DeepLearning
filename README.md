@@ -90,6 +90,3 @@ To explore the notebooks locally:
 3. Launch Jupyter Notebook or Jupyter Lab:
    ```bash
    jupyter notebook
-   ```
-
-Feel free to explore the code, experiment with different hyperparameters, and learn along with me! 🌟
